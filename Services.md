@@ -5,3 +5,8 @@ To add a new service, click on the "Add service" button. A menu will appear with
 
 You can browse the list of our services using the arrows and click on the service you want to add.
 ![](https://media.discordapp.net/attachments/558022976851935242/1330663616386564186/Screenshot_2025-01-19_23-21-36.png?ex=678ecc90&is=678d7b10&hm=b34d2463c2c12a20bb4e5551e632826f321109f26b9031aa38f1e06f6e3b547e&=&format=webp&quality=lossless&width=1051&height=593)
+
+
+## Create an area
+
+To create an area you need at least to activate 2 services. Then click here to add an area :
