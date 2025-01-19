@@ -1,1 +1,7 @@
-![](https://cdn.discordapp.com/attachments/558022976851935242/1330647331346845696/logo.png?ex=678ebd66&is=678d6be6&hm=de8833f2bbf8d5ef90349d785fd25e079ca944388408a76905fcca929b0b80a2&format=webp&quality=lossless)
+## Welcome to the user documentation of the Area
+
+In this documentation you will learn how to use the Area application.
+Here are the main point that will be explained:
+> ddd
+* How to create an Area account
+* How to login with an Area account
