@@ -10,3 +10,4 @@ You can browse the list of our services using the arrows and click on the servic
 ## Create an area
 
 To create an area you need at least to activate 2 services. Then click here to add an area :
+![](https://media.discordapp.net/attachments/558022976851935242/1330665851225112712/Screenshot_2025-01-19_23-30-38.png?ex=678ecea5&is=678d7d25&hm=d3e05827f4760d69297bb18a0121305ec4ef343b42117b7a8ba692c23bfea1ed&=&format=webp&quality=lossless&width=550&height=308)
