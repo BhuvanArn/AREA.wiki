@@ -6,4 +6,6 @@ To create an area account you need to click on the register button.
 
 Then, you will be redirected to the register page.
 ![](https://media.discordapp.net/attachments/558022976851935242/1330652659509891113/Screenshot_2025-01-19_22-38-15.png?ex=678ec25c&is=678d70dc&hm=ef8dd6b3b9768a3845671fc4bd9c2a8b287ef848f586006d77622a32863f1f65&=&format=webp&quality=lossless)
+Fill the inputs with your personal information and click on register.
+You will be redirected to the login page. You need to login with the account you've created.
 
