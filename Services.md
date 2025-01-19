@@ -3,5 +3,5 @@
 To add a new service, click on the "Add service" button. A menu will appear with the list of our services.
 ![](https://media.discordapp.net/attachments/558022976851935242/1330662357453639852/Screenshot_2025-01-19_23-16-50.png?ex=678ecb64&is=678d79e4&hm=d817832e6c0e9b7f60d7504edf40a8287f36e3b03537cb7e406b4638dba9ebc9&=&format=webp&quality=lossless&width=550&height=310)
 
-You can browse the list of our services using the arrows
+You can browse the list of our services using the arrows and click on the service you want to add.
 ![](https://media.discordapp.net/attachments/558022976851935242/1330663616386564186/Screenshot_2025-01-19_23-21-36.png?ex=678ecc90&is=678d7b10&hm=b34d2463c2c12a20bb4e5551e632826f321109f26b9031aa38f1e06f6e3b547e&=&format=webp&quality=lossless&width=1051&height=593)
