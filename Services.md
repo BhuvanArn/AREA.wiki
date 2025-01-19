@@ -18,3 +18,6 @@ Click here to add an action :
 Click here to add a reaction :
 ![](https://media.discordapp.net/attachments/1303739948171526246/1330667309374636042/Screenshot_2025-01-19_23-36-37.png?ex=678ed001&is=678d7e81&hm=028e4999b3b847a1a0ad22bab8a2605050d3408ac30a6c43ad594bef718269f9&=&format=webp&quality=lossless&width=1051&height=593)
 
+Now you can choose a name for your area and save it !
+![](https://media.discordapp.net/attachments/1303739948171526246/1330668464964374678/Screenshot_2025-01-19_23-40-50.png?ex=678ed114&is=678d7f94&hm=cca0aa4c83fb69c4b8f2d12f4d5d01cbdcc3efe8415da13829625cc2e64ad3c1&=&format=webp&quality=lossless&width=550&height=310)
+
