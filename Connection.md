@@ -18,6 +18,6 @@ To login to your area account, you need to click on the login button.
 
 Then, you will be redirected to the login page.
 ![](https://media.discordapp.net/attachments/558022976851935242/1330654357179469895/Screenshot_2025-01-19_22-45-12.png?ex=678ec3f1&is=678d7271&hm=9879e23d68fc51bd459c2baa33e134b692f7179ffbba5f0d07e74b1d91ac4e3d&=&format=webp&quality=lossless&width=557&height=593)
-Fill the inputs with your personal information and click on login.
-You will be redirected to your panel.
+
+Fill the inputs with your personal information and click on login. You will be redirected to your panel.
 
