@@ -9,5 +9,12 @@ You can browse the list of our services using the arrows and click on the servic
 
 ## Create an area
 
-To create an area you need at least to activate 2 services. Then click here to add an area :
+To create an area you need at least to activate 2 services. Then click here to add an area, a menu will appear :
 ![](https://media.discordapp.net/attachments/558022976851935242/1330665851225112712/Screenshot_2025-01-19_23-30-38.png?ex=678ecea5&is=678d7d25&hm=d3e05827f4760d69297bb18a0121305ec4ef343b42117b7a8ba692c23bfea1ed&=&format=webp&quality=lossless&width=550&height=308)
+
+Click here to add an action :
+![](https://media.discordapp.net/attachments/1303739948171526246/1330667309076975697/Screenshot_2025-01-19_23-36-01.png?ex=678ed001&is=678d7e81&hm=6804f22c82d6eee92fc62305732f307b8122b5074d005e6dd1f8e3826000f343&=&format=webp&quality=lossless&width=1061&height=593)
+
+Click here to add a reaction :
+![](https://media.discordapp.net/attachments/1303739948171526246/1330667309374636042/Screenshot_2025-01-19_23-36-37.png?ex=678ed001&is=678d7e81&hm=028e4999b3b847a1a0ad22bab8a2605050d3408ac30a6c43ad594bef718269f9&=&format=webp&quality=lossless&width=1051&height=593)
+
