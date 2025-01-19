@@ -10,3 +10,5 @@ Then, you will be redirected to the register page.
 Fill the inputs with your personal information and click on register.
 You will be redirected to the login page. You need to login with the account you've created.
 
+## Login to an area account
+
