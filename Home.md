@@ -1,1 +1,1 @@
-Welcome to the LastChance---AREA wiki!
+![](https://discord.com/channels/552950777270763532/558022976851935242/1330647331468607571)
